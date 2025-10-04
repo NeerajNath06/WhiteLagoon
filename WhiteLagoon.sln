@@ -5,6 +5,12 @@ VisualStudioVersion = 17.14.36202.13 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLagoon.Web", "WhiteLagoon.Web\WhiteLagoon.Web.csproj", "{C403B5B0-911E-4279-A535-7CE5DE5C6E29}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLagoon.Domain", "WhiteLagoon.Domain\WhiteLagoon.Domain.csproj", "{84350A55-6666-45EC-AF25-E7A496E66226}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLagoon.Application", "WhiteLagoon.Application\WhiteLagoon.Application.csproj", "{C9C51FD0-9F55-46B6-ABB8-7A2B8DBD7B8F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteLagoon.Infrustructure", "WhiteLagoon.Infrustructure\WhiteLagoon.Infrustructure.csproj", "{8F6DC381-6215-4A88-9837-1DCBDF25C76A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +21,18 @@ Global
 		{C403B5B0-911E-4279-A535-7CE5DE5C6E29}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C403B5B0-911E-4279-A535-7CE5DE5C6E29}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C403B5B0-911E-4279-A535-7CE5DE5C6E29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84350A55-6666-45EC-AF25-E7A496E66226}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84350A55-6666-45EC-AF25-E7A496E66226}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84350A55-6666-45EC-AF25-E7A496E66226}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84350A55-6666-45EC-AF25-E7A496E66226}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9C51FD0-9F55-46B6-ABB8-7A2B8DBD7B8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9C51FD0-9F55-46B6-ABB8-7A2B8DBD7B8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9C51FD0-9F55-46B6-ABB8-7A2B8DBD7B8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9C51FD0-9F55-46B6-ABB8-7A2B8DBD7B8F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F6DC381-6215-4A88-9837-1DCBDF25C76A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F6DC381-6215-4A88-9837-1DCBDF25C76A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F6DC381-6215-4A88-9837-1DCBDF25C76A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F6DC381-6215-4A88-9837-1DCBDF25C76A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
